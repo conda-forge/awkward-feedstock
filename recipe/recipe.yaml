@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.15.1"
+  version: "2.16.0"
 
 package:
   name: awkward
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/awkward/awkward-${{ version }}.tar.gz
-  sha256: 02c121f260fcc5965fca6ed5dd8b5e502c977ea893943265dcbbbb5ccc5bc343
+  sha256: 5ac94ccbae1cde411dd7fb7e5b3a910bd847330d6af32e44d9be9de408a17f0b
 
 build:
   number: 0
@@ -24,9 +24,9 @@ requirements:
     - hatch-fancy-pypi-readme
   run:
     - python >=${{ python_min }}
-    - awkward-cpp ==59
+    - awkward-cpp ==60
     - importlib-metadata >=4.13.0
-    - numpy >=1.21.3
+    - numpy >=2.0.0
     - packaging
     - fsspec >=2022.11.0
 
